@@ -30,22 +30,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "news-our-large-spatial-model-lsm-is-accepted-to-neurips-2024-as-co-first-author",
-          title: 'Our Large Spatial Model (LSM) is accepted to NeurIPS 2024 as co-first author....',
-          description: "",
-          section: "News",},{id: "news-dynamicverse-is-accepted-to-neurips-2025",
-          title: 'DynamicVerse is accepted to NeurIPS 2025.',
-          description: "",
-          section: "News",},{id: "news-three-papers-accepted-to-cvpr-2026-spatialstack-co-first-vlm-3r-co-first-and-thinking-in-dynamics",
-          title: 'Three papers accepted to CVPR 2026: SpatialStack (co-first), VLM-3R (co-first), and Thinking in...',
-          description: "",
-          section: "News",},{id: "news-received-my-m-s-from-xiamen-university",
-          title: 'Received my M.S. from Xiamen University.',
-          description: "",
-          section: "News",},{id: "news-started-my-ph-d-at-texas-a-amp-amp-m-university-in-the-phai-lab-advised-by-prof-zhiwen-fan",
-          title: 'Started my Ph.D. at Texas A&amp;amp;amp;M University in the PHAI Lab, advised by...',
-          description: "",
-          section: "News",},{
+        },{
         id: 'social-cv',
         title: 'CV',
         section: 'Socials',
