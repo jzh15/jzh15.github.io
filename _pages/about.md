@@ -6,7 +6,7 @@ subtitle: Ph.D. student at Texas A&M University
 
 profile:
   align: right
-  image: personal/jian_zhang_linkedin_crop.jpg
+  image: personal/jian_zhang_homepage.jpg
   image_circular: true # crops the image to make it circular
   # more_info: >
   #   <p>Email: zjrandomyeah@gmail.com</p>
