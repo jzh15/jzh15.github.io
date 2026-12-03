@@ -1,0 +1,17 @@
+---
+layout: null
+permalink: /assets/json/citations.json
+sitemap: false
+---
+{%- assign total = 0 -%}
+{
+  "updated": "{{ site.data.citations.metadata.last_updated }}",
+  "papers": {
+    {%- for p in site.data.citations.papers %}
+    {%- assign id = p[0] | split: ':' | last %}
+    "{{ id }}": {{ p[1].citations }}{% unless forloop.last %},{% endunless %}
+    {%- assign total = total | plus: p[1].citations %}
+    {%- endfor %}
+  },
+  "total": {{ total }}
+}
