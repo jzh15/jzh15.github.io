@@ -59,6 +59,13 @@ ninja.data = [{
           window.open("https://scholar.google.com/citations?user=qBNtBsAAAAAJ", "_blank");
         },
       },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/jian-zhang-1a03a7385", "_blank");
+        },
+      },{
       id: 'light-theme',
       title: 'Change theme to light',
       description: 'Change the theme of the site to Light',
