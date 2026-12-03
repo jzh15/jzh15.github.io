@@ -223,7 +223,19 @@ ul.task-list input[type="checkbox"] {
   margin-right: 1rem;
 }
 
+.homepage-portrait {
+  max-width: 128px;
+
+  img.rounded-circle {
+    object-position: center 64%;
+  }
+}
+
 @media (min-width: 576px) {
+  .homepage-portrait {
+    max-width: 180px;
+  }
+
   .profile {
     width: 30%;
 
