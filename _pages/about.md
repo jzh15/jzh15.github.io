@@ -27,8 +27,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello, I am Jian Zhang (张舰), and I also go by Dylan. I am a Ph.D. student in Computer Engineering at Texas A&M University, working in the [PHAI Lab](https://phai-lab.github.io/) and advised by [Prof. Zhiwen Fan](https://zhiwenfan.github.io). Over the past two years, I have had impactful collaborations with [Yue Huang](https://huangyue05.github.io/) and [Xinghao Ding](https://informatics.xmu.edu.cn/en/info/1069/1076.htm), through which I developed core research skills and a clear long-term goal: building systems that can perceive, decide, and act in the physical world like humans. I believe this direction can fundamentally reshape society.
+I am Jian (Dylan) Zhang (张舰), a Ph.D. student in Computer Engineering at Texas A&M University, working in the [PHAI Lab](https://phai-lab.github.io/) and advised by [Prof. Zhiwen Fan](https://zhiwenfan.github.io). Over the past two years, I have collaborated closely with [Prof. Yue Huang](https://huangyue05.github.io/) and [Prof. Xinghao Ding](https://informatics.xmu.edu.cn/en/info/1069/1076.htm), an experience that shaped my long-term research vision: building systems that can perceive, reason, and act in the physical world like humans.
 
-In my early stage, I focused on faster 3D reconstruction and semantic 3D representation. I am now increasingly focused on intelligence for embodied systems in the physical world.
+My earlier work focused on efficient 3D reconstruction and semantic 3D representations. Now, my research is increasingly focused on embodied intelligence.
 
 I am currently seeking internship opportunities. Feel free to contact me by email.
