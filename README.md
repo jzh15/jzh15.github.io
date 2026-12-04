@@ -25,6 +25,7 @@ Layered geometry-language fusion for 3D VLM spatial reasoning.
 
 ## Other Recent Projects
 
+- [ViewNeXt](https://phai-lab.github.io/ViewNext/): diffusion-based novel view synthesis from a few posed images, as sparse views or camera-path videos
 - [VLM-3R](https://vlm-3r.github.io/): vision-language models augmented with instruction-aligned 3D reconstruction
 - [DynamicVerse](https://dynamic-verse.github.io/): physically-aware multimodal framework for 4D world modeling
 - [Large Spatial Model](https://largespatialmodel.github.io/): end-to-end unposed images to semantic 3D

@@ -1,5 +1,11 @@
 {
   "repos": {
+    "phai-lab/ViewNext": {
+      "description": "ViewNeXt: Diffusion-Based View Synthesis Revisited",
+      "language": "HTML",
+      "stargazers_count": 55,
+      "forks_count": 3
+    },
     "jzh15/SpatialStack": {
       "description": "[CVPR 2026]SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning",
       "language": "Python",
