@@ -1,28 +1,50 @@
 \documentclass{resume} % Use the custom resume.cls style
 
-\usepackage{hyperref}
-\usepackage[usenames,dvipsnames]{color,xcolor}
-
-\usepackage{vwcol}
+\usepackage[dvipsnames]{xcolor}
 \usepackage{enumitem}
-
-\usepackage{vwcol}
-
-\usepackage{graphicx,calc}
+\usepackage{graphicx}
 \newcommand*\git{\vcenter{\hbox{\includegraphics[width=.9em]{icon/Git.png}}}}
 \newcommand*\Google{\vcenter{\hbox{\includegraphics[width=.9em]{icon/Google.png}}}}
 \newcommand*\web{\vcenter{\hbox{\includegraphics[width=.9em]{icon/Web.png}}}}
 \newcommand*\email{\vcenter{\hbox{\includegraphics[width=.9em]{icon/Mail.png}}}}
 \newcommand*\phone{\vcenter{\hbox{\includegraphics[width=.9em]{icon/Phone.png}}}}
-\newcommand*\twitter{\vcenter{\hbox{\includegraphics[width=.9em]{icon/X.png}}}}
 \newcommand*\linkedin{\vcenter{\hbox{\includegraphics[width=.9em]{icon/LinkedIn.png}}}}
 
 \usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry} % Document margins
-\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
-\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+
+% Links are already colored and underlined by hand, so drop hyperref's boxes.
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Jian Zhang - Resume}, pdfauthor={Jian Zhang}}
 
 % 全局取消段落缩进
 \setlength{\parindent}{0pt}
+
+%----------------------------------------------------------------------------------------
+%	PUBLICATION MACROS
+%----------------------------------------------------------------------------------------
+
+\newcommand{\me}{\underline{\textbf{J. Zhang}}}
+\newcommand{\plink}[2]{\href{#1}{[\underline{#2}]}}
+\newcommand{\publabel}[1]{\textbf{\underline{#1}}}
+
+% Ends the paragraph with #1 flush right on its last line,
+% or on a line of its own when it does not fit there.
+\newcommand{\flushend}[1]{\unskip\nobreak\hfil\penalty50\hskip1.2em\hbox{}\nobreak\hfil
+  \mbox{#1}\parfillskip=0pt \finalhyphendemerits=0 \par}
+
+% One publication entry; the layout of every entry is defined here.
+% \pub[impact]{title}{venue}{authors}{one-line contribution}{links}
+% The optional impact note (citations / stars) closes the author line.
+\newlength{\pubvenuewd}
+\newcommand{\pub}[6][]{%
+  \par\vspace{1.9mm}%
+  \settowidth{\pubvenuewd}{\textbf{#3}}%
+  \noindent\parbox[t]{\dimexpr\linewidth-\pubvenuewd-1.5em\relax}{\raggedright\textbf{#2}}%
+  \hfill\textbf{#3}\par
+  \vspace{0.3mm}%
+  {#4\ifx\relax#1\relax\par\else\flushend{\footnotesize #1}\fi}%
+  \vspace{0.2mm}%
+  {\footnotesize\emph{#5}\flushend{\color{BlueViolet}#6}}}
 
 \begin{document}
 
@@ -33,18 +55,19 @@
 \end{minipage}%
 \hspace{.8cm}%
 \begin{minipage}[t]{\dimexpr0.6\linewidth-.8cm\relax}
-\small $\web$ \href{https://jzh15.github.io/}{\textcolor{BlueViolet}{\underline{\textbf{Website}}}} 
+\small $\web$ \href{https://jzh15.github.io/}{\textcolor{BlueViolet}{\underline{\textbf{Website}}}}
 \hspace{0mm} $\Google$ \href{https://scholar.google.com/citations?user=qBNtBsAAAAAJ&hl=en&oi=sra}{\textcolor{BlueViolet}{\bf \underline{Scholar}}} \hspace{0mm} $\git$ \href{https://github.com/jzh15}{\textcolor{BlueViolet}{\bf \underline{GitHub}}} \hspace{0mm} $\linkedin$ \href{https://www.linkedin.com/in/jian-zhang-1a03a7385/}{\textcolor{BlueViolet}{\bf \underline{LinkedIn}}}
 
-$\email$ zjrandomyeah@gmail.com
+$\email$ \href{mailto:zjrandomyeah@gmail.com}{zjrandomyeah@gmail.com}
 \end{minipage}\par}
 
 \vspace{-0.7mm}
 \begin{rSection}{Research Interests}
 \vspace{-1mm}
-\begin{itemize}[leftmargin=1.5em, itemsep=-0.5mm]
-    \item \textbf{3D Spatial Understanding \& Embodied Intelligence}: 
-    \\ \small 3D Vision-Language Models, World Models, Embodied Agents
+\begin{itemize}[leftmargin=1.5em, itemsep=0.2mm, parsep=0pt, topsep=0pt]
+    \item \textbf{3D Spatial Understanding}: {\small 3D vision-language models, spatial-temporal reasoning from video}
+    \item \textbf{World Models}: {\small camera-controlled video diffusion, novel view synthesis, 3D/4D reconstruction}
+    \item \textbf{Embodied Intelligence}: {\small agents that perceive, reason, and act in the physical world}
 \end{itemize}
 \end{rSection}
 
@@ -53,17 +76,17 @@ $\email$ zjrandomyeah@gmail.com
 \begin{rSection}{Education}
 \vspace{-0mm}
 \vspace{-1mm}
-{\bf Texas A\&M University} \hfill Sep. 2026 - Present
+{\bf Texas A\&M University} \hfill Sep. 2026 -- Present
 \\ Ph.D., Computer Engineering
 \hfill Advisor: Prof. \href{https://zhiwenfan.github.io/}{\textcolor{BlueViolet}{Zhiwen Fan}}
 
 \vspace{-1mm}
-{\bf Xiamen University} \hfill Sep. 2023 - Jun. 2026
-\\ M.S., Information \& Communication Engineering 
-\hfill Advisors: Prof. \href{https://huangyue05.github.io/}{\textcolor{BlueViolet}{Yue Huang}} \& \href{https://informatics.xmu.edu.cn/en/info/1069/1076.htm}{\textcolor{BlueViolet}{Xinghao Ding}}
+{\bf Xiamen University} \hfill Sep. 2023 -- Jun. 2026
+\\ M.S., Information \& Communication Engineering
+\hfill Advisors: Prof. \href{https://huangyue05.github.io/}{\textcolor{BlueViolet}{Yue Huang}} \& Prof. \href{https://informatics.xmu.edu.cn/en/info/1069/1076.htm}{\textcolor{BlueViolet}{Xinghao Ding}}
 
 \vspace{-1mm}
-{\bf Nanchang University} \hfill Sep. 2019 - Jun. 2023
+{\bf Nanchang University} \hfill Sep. 2019 -- Jun. 2023
 \\ B.S., Data Science and Big Data Technology
 \hfill Advisor: Prof. \href{https://teacher.ncu.edu.cn/publish/091987/}{\textcolor{BlueViolet}{Li Zhu}}
 
@@ -71,69 +94,64 @@ $\email$ zjrandomyeah@gmail.com
 
 \vspace{-1mm}
 
-\begin{rSection}{Selected Publications\&Manuscripts}
-\sloppy
-\vspace{-1mm}
-\small{* denotes an equal contribution.} \\
-\textbf{\underline{A. 3D Vision-Language Models}}:
+\begin{rSection}{Selected Publications \& Manuscripts}
+\small
+\setlength{\parskip}{0pt}
+\vspace{1.1mm}
+\publabel{First / Co-First Author} \hfill {\footnotesize * equal contribution; citation and GitHub star counts as of Dec.\ 2026}
 
-{\bf CVPR 2026}: Z. Fan*, \underline{\textbf{J. Zhang}}*, R. Li, J. Zhang, R. Chen, H. Hu, K. Wang, H. Qu, S. Zhou, D. Wang, Z. Yan, H. Xu, J. Theiss, T. Chen, J. Li, Z. Tu, Z. Wang, R. Ranjan,
-"{\texttt{VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction}}". {\footnotesize\emph{Aligns VLMs with 3D reconstruction for spatial-temporal reasoning.}}\\
-\hspace{1em}
-{\color{BlueViolet}
-\href{https://arxiv.org/abs/2505.20279}{[\underline{Paper}]}\hspace{1em}
-\href{https://github.com/VITA-Group/VLM-3R}{[\underline{Code}]}\hspace{1em}
-\href{https://vlm-3r.github.io/}{[\underline{Project Page}]}}
-\vspace{-1mm}
+\pub[91 stars]{ViewNeXt: Diffusion-Based View Synthesis Revisited}{arXiv, Dec.\ 2026}
+{\me*, B. Liu*, N. Chen, H. Wang, S. Bei, X. Gong, G. Wetzstein, Y. Wang, Z. Fan}
+{Freezes the video diffusion backbone and trains only camera control, which probing shows is all it lacks. One model unifies sparse-view and trajectory NVS, with the best perceptual quality across benchmarks and more accurate camera control than geometry-conditioned methods, in just 650 GPU hours of training.}
+{\plink{https://arxiv.org/abs/2612.06207}{Paper}
+ \plink{https://github.com/phai-lab/ViewNext}{Code}
+ \plink{https://phai-lab.github.io/ViewNext/}{Project}}
 
-{\bf CVPR 2026}: \underline{\textbf{J. Zhang}}*, S. Zhou*, B. Liu*, A. Kadambi, Z. Fan,
-"{\texttt{SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning}}". {\footnotesize\emph{Fuses layered geometry-language features for 3D spatial reasoning.}}\\
-\hspace{1em} {\color{BlueViolet} \href{https://arxiv.org/abs/2603.27437}{[\underline{Paper}]}\hspace{1em} \href{https://github.com/jzh15/SpatialStack}{[\underline{Code}]}\hspace{1em} \href{https://spatial-stack.github.io/}{[\underline{Project Page}]}} \vspace{-1mm}
+\pub{SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning}{CVPR 2026}
+{\me*, S. Zhou*, B. Liu*, A. Kadambi, Z. Fan}
+{Injects multi-level geometry features layer by layer into the LLM decoder, preserving the hierarchical geometric cues that single-level fusion discards.}
+{\plink{https://arxiv.org/abs/2603.27437}{Paper}
+ \plink{https://github.com/jzh15/SpatialStack}{Code}
+ \plink{https://spatial-stack.github.io/}{Project}}
 
-{\bf CVPR 2026}: Y. Huang*, K. Wen*, R. Gao*, D. Liu, Y. Lou, J. Wu, J. Xu, \underline{\textbf{J. Zhang}}, Z. Yang, Y. Lin, C. Li, P. Pan, J. Lu, J. Jiang, X. Ding, Y. Huang, Z. Wang,
-"{\texttt{Thinking in Dynamics: How Multimodal Large Language Models Perceive, Track, and Reason Dynamics in Physical 4D World}}". {\footnotesize\emph{Benchmarks MLLMs on dynamic 4D physical reasoning.}}\\
-\hspace{1em} {\color{BlueViolet} \href{https://arxiv.org/abs/2603.12746}{[\underline{Paper}]}\hspace{1em} \href{https://github.com/Dynamics-X/Thinking-in-Dynamics}{[\underline{Code}]}\hspace{1em} \href{https://dyn-bench.github.io/}{[\underline{Project Page}]}} \vspace{-1mm}
+\pub[218 citations, 460 stars]{VLM-3R: Vision-Language Models Augmented with\\ Instruction-Aligned 3D Reconstruction}{CVPR 2026}
+{Z. Fan*, \me*, R. Li, J. Zhang, R. Chen, H. Hu, K. Wang, P. Wang, H. Qu, S. Zhou, D. Wang, Z. Yan, H. Xu, J. Theiss, T. Chen, J. Li, Z. Tu, Z. Wang, R. Ranjan}
+{3D spatial-temporal reasoning from monocular video alone: a geometry encoder supplies implicit 3D tokens, removing the need for depth sensors or pre-built 3D maps.}
+{\plink{https://arxiv.org/abs/2505.20279}{Paper}
+ \plink{https://github.com/VITA-Group/VLM-3R}{Code}
+ \plink{https://vlm-3r.github.io/}{Project}}
 
-{\bf NeurIPS 2025}: K. Wen*, Y. Huang*, R. Chen, H. Zheng, Y. Lin, P. Pan, C. Li, W. Cong, \underline{\textbf{J. Zhang}}, J. Lu, C. Lin, D. Wang, Z. Yan, H. Xu, J. Theiss, Y. Huang, X. Ding, R. Ranjan, Z. Fan,
-"{\texttt{DynamicVerse: A Physically-Aware Multimodal Framework for 4D World Modeling}}". {\footnotesize\emph{Builds physical-scale 4D world modeling data from real videos.}}\\
-\hspace{1em}
-{\color{BlueViolet}
-\href{https://arxiv.org/pdf/2512.03000}{[\underline{Paper}]}\hspace{1em}
-\href{https://github.com/Dynamics-X/DynamicVerse}{[\underline{Code}]}\hspace{1em}
-\href{https://dynamic-verse.github.io/}{[\underline{Project Page}]}}
-\vspace{-1mm}
+\pub[98 citations, 245 stars]{Large Spatial Model: End-to-end Unposed Images to Semantic 3D}{NeurIPS 2024}
+{Z. Fan*, \me*, W. Cong, P. Wang, R. Li, K. Wen, S. Zhou, A. Kadambi, Z. Wang, D. Xu, B. Ivanovic, M. Pavone, Y. Wang}
+{Replaces the multi-stage SfM pipeline with one feed-forward Transformer that jointly predicts geometry, appearance, and language-queryable semantics from unposed images; first real-time semantic 3D reconstruction.}
+{\plink{https://arxiv.org/abs/2410.18956}{Paper}
+ \plink{https://github.com/NVlabs/LSM}{Code}
+ \plink{https://largespatialmodel.github.io/}{Project}}
 
-{ {\bf NeurIPS 2024}}: Z. Fan*, \underline{\textbf{J. Zhang}}*, W. Cong, P. Wang, R. Li, K. Wen, S. Zhou, A. Kadambi, Z. Wang, D. Xu, B. Ivanovic, M. Pavone, Y. Wang,
- "{\texttt{Large Spatial Model: End-to-end Unposed Images to Semantic 3D}}". {\footnotesize\emph{Maps unposed images directly to semantic 3D representations.}}\\
-\hspace{1em} {\color{BlueViolet} \href{https://arxiv.org/abs/2410.18956}{[\underline{Paper}]} \hspace{1em} \href{https://github.com/NVlabs/LSM}{[\underline{Code}]} \hspace{1em} \href{https://largespatialmodel.github.io/}{[\underline{Project Page}]}} \hspace{1em}
-\vspace{-1mm}
+\vspace{2.6mm}
+\publabel{Co-Author}
 
-\textbf{\underline{B. Sparse-view 3D Reconstruction}}:
+\pub{Thinking in Dynamics: How Multimodal Large Language Models\\ Perceive, Track, and Reason Dynamics in Physical 4D World}{CVPR 2026}
+{Y. Huang*, K. Wen*, R. Gao*, \ldots, \me, \ldots, X. Ding, Y. Huang, Z. Wang}
+{Benchmarks MLLMs on dynamic 4D physical reasoning.}
+{\plink{https://arxiv.org/abs/2603.12746}{Paper}
+ \plink{https://github.com/Dynamics-X/Thinking-in-Dynamics}{Code}
+ \plink{https://dyn-bench.github.io/}{Project}}
 
-{ {\bf ArXiv Preprint}}: Z. Fan*, W. Cong*, K. Wen*, K. Wang, \underline{\textbf{J. Zhang}}, X. Ding, D. Xu, B. Ivanovic, M. Pavone, G. Pavlakos, Z. Wang, Y. Wang,
- "{\texttt{InstantSplat: Sparse-view Gaussian Splatting in Seconds}}". {\footnotesize\emph{Reconstructs sparse-view scenes with fast pose-free Gaussian splatting.}}\\
-\hspace{1em} {\color{BlueViolet} \href{https://arxiv.org/abs/2403.20309}{[\underline{Paper}]} \hspace{1em} \href{https://github.com/NVlabs/InstantSplat}{[\underline{Code}]} \hspace{1em} \href{https://instantsplat.github.io/}{[\underline{Project Page}]}} \hspace{1em}
-\vspace{-1mm}
- 
-\vspace{-1mm}
-\end{rSection}
-\fussy
+\pub{DynamicVerse: A Physically-Aware Multimodal Framework\\ for 4D World Modeling}{NeurIPS 2025}
+{K. Wen*, Y. Huang*, \ldots, \me, \ldots, R. Ranjan, Z. Fan}
+{Builds physical-scale 4D world modeling data from real videos.}
+{\plink{https://arxiv.org/abs/2512.03000}{Paper}
+ \plink{https://github.com/Dynamics-X/DynamicVerse}{Code}
+ \plink{https://dynamic-verse.github.io/}{Project}}
 
-\begin{rSection}{Selected Experience}
+\pub[406 citations, 1.7k stars]{InstantSplat: Sparse-view Gaussian Splatting in Seconds}{arXiv 2024}
+{Z. Fan*, W. Cong*, K. Wen*, K. Wang, \me, X. Ding, D. Xu, B. Ivanovic, M. Pavone, G. Pavlakos, Z. Wang, Y. Wang}
+{Replaces SfM with geometric foundation-model priors and Gaussian bundle adjustment: 30$\times$ faster and 2$\times$ SSIM vs.\ SfM + 3D-GS.}
+{\plink{https://arxiv.org/abs/2403.20309}{Paper}
+ \plink{https://github.com/NVlabs/InstantSplat}{Code}
+ \plink{https://instantsplat.github.io/}{Project}}
 
-\vspace{-0.5mm}
-
-{ {\bf \href{https://vita-group.github.io/group.html}{\textcolor{BlueViolet}{VITA Group}}, University of Texas at Austin}} \hfill  Jan. 2024 - May. 2025
-\\Remote RA on 3D Semantic Reconstruction \hfill Advisor: Prof. {\color{BlueViolet} \href{https://vita-group.github.io/group.html}{Atlas Wang}}
-
-\end{rSection}
-
-\vspace{-0.5mm}
-\begin{rSection}{Selected  Honors}
-\vspace{-1mm}
-\begin{itemize}[leftmargin=1.5em]
-    \item \small Outstanding Graduate of Nanchang University (Top 5\%) \hfill 2023
-\end{itemize}
 \end{rSection}
 
 \end{document}
