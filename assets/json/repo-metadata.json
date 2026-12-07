@@ -3,8 +3,8 @@
     "phai-lab/ViewNext": {
       "description": "ViewNeXt: Diffusion-Based View Synthesis Revisited",
       "language": "Python",
-      "stargazers_count": 94,
-      "forks_count": 3
+      "stargazers_count": 105,
+      "forks_count": 4
     },
     "jzh15/SpatialStack": {
       "description": "[CVPR 2026]SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning",
