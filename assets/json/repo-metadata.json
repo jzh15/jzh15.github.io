@@ -3,7 +3,7 @@
     "phai-lab/ViewNext": {
       "description": "ViewNeXt: Diffusion-Based View Synthesis Revisited",
       "language": "Python",
-      "stargazers_count": 111,
+      "stargazers_count": 116,
       "forks_count": 4
     },
     "jzh15/SpatialStack": {
@@ -33,7 +33,7 @@
     "Dynamics-X/Thinking-in-Dynamics": {
       "description": "[CVPR 2026]\"Thinking in Dynamics: How Multimodal Large Language Models Perceive, Track, and Reason Dynamics in Physical 4D World\"",
       "language": "Python",
-      "stargazers_count": 18,
+      "stargazers_count": 17,
       "forks_count": 1
     },
     "NVlabs/InstantSplat": {
