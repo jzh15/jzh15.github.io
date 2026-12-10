@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-09'
+  last_updated: '2026-12-10'
 papers:
   qBNtBsAAAAAJ:2osOgNQ5qMEC:
     citations: 15
@@ -18,10 +18,10 @@ papers:
     title: 'DynamicVerse: A Physically-Aware Multimodal Framework for 4D World Modeling'
     year: '2025'
   qBNtBsAAAAAJ:u-x6o8ySG0sC:
-    citations: 100
+    citations: 99
     title: 'Large Spatial Model: End-to-end Unposed Images to Semantic 3D'
     year: '2024'
   qBNtBsAAAAAJ:u5HHmVD_uO8C:
-    citations: 409
+    citations: 407
     title: 'InstantSplat: Sparse-view Gaussian Splatting in Seconds'
     year: '2024'
