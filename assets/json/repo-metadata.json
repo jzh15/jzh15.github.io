@@ -3,7 +3,7 @@
     "phai-lab/ViewNext": {
       "description": "ViewNeXt: Diffusion-Based View Synthesis Revisited",
       "language": "Python",
-      "stargazers_count": 116,
+      "stargazers_count": 123,
       "forks_count": 4
     },
     "jzh15/SpatialStack": {
@@ -40,7 +40,7 @@
       "description": "InstantSplat: Sparse-view SfM-free Gaussian Splatting in Seconds",
       "language": "Python",
       "stargazers_count": 1718,
-      "forks_count": 156
+      "forks_count": 155
     }
   }
 }
